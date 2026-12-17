@@ -1,0 +1,61 @@
+/* White as the main canvas; blue only as a restrained accent. */
+:root{--paper:#ffffff;--ink:#243345;--muted:#5b6b7c;--line:#dce4ed;--accent:#3569a5;--blue:#3569a5;--blue-hover:#245183;--blue-soft:#f5f9fd;--blue-pale:#edf4fb;--surface:#ffffff;--portal-green:var(--blue);--portal-green-dark:var(--blue-hover);--portal-mist:var(--blue-soft);--portal-border:#dfe7ef;--portal-white:var(--surface)}
+::selection{background:#dceafb;color:#193a60}
+a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:var(--blue)}
+.header{margin-inline:0;max-width:none;padding-inline:64px;background:#fff;color:var(--ink);border-bottom-color:#e4ebf2}
+.header .site-name>small{color:#6a8099}
+.top-nav>a:after{background:var(--blue)}
+.top-nav>a[aria-current=page]{color:var(--blue)}
+.header a:focus-visible{outline-color:var(--blue)}
+.text-link{border-bottom-color:#9bb6d2}
+.text-link:hover{color:var(--blue);border-color:var(--blue)}
+.status{border-color:#c3d5e8;background:var(--blue-pale);color:#365f8c}
+.approach{background:var(--blue-soft)}
+.approach-steps article{border-top-color:#d5e0ec}
+.tour-calendar{background:var(--blue-pale)}
+.date-line{background:#96afca}
+.tour-primary-link{background:var(--blue);color:white}
+.tour-primary-link:hover{background:var(--blue-hover)}
+.portal-kicker{color:var(--blue)}
+.portal-heading-line{background:#80a7cf}
+.portal-button{background:var(--blue);border-color:var(--blue);color:white}
+.portal-button:hover{background:var(--blue-hover);border-color:var(--blue-hover);box-shadow:0 3px 12px #24518310}
+.portal-button-outline{background:white;color:var(--blue);border-color:#9bb6d2}
+.portal-button-outline:hover{background:var(--blue-soft);color:var(--blue-hover);border-color:var(--blue)}
+.portal-button:focus-visible,.portal-report-card>a:focus-visible{outline-color:var(--blue)}
+.portal-tour-section{background:#f7faff;color:var(--ink);border-color:#e7eef6}
+.portal-tour-section .portal-section-heading .portal-kicker{color:var(--blue)}
+.portal-tour-section .portal-heading-line{background:#80a7cf}
+.portal-tour-card{background:white;color:var(--ink);border-color:var(--portal-border);box-shadow:0 4px 20px #203a5a06}
+.portal-tour-meta .status{background:var(--blue-pale);color:#365f8c;border-color:#c3d5e8}
+.portal-tour-facts>div{border-bottom-color:#e1e9f2}
+.portal-tour-body .portal-button{background:var(--blue);border-color:var(--blue);color:white}
+.portal-tour-body .portal-button:hover{background:var(--blue-hover);border-color:var(--blue-hover)}
+.portal-poster .current-tour-poster img{box-shadow:0 3px 16px #203a5a08}
+.portal-report-card{background:white;border-color:var(--portal-border);box-shadow:0 3px 18px #203a5a06}
+.portal-report-meta>span{background:var(--blue-pale);color:#365f8c}
+.portal-card-link{color:var(--blue);border-top-color:#e1e9f2}
+.portal-report-card>a:hover .portal-card-link{color:var(--blue-hover)}
+.portal-join-layout{background:white;border-color:var(--portal-border)}
+.portal-contact{background:white;color:var(--ink);border-top-color:#e4ebf2}
+.portal-contact .portal-kicker{color:var(--blue)}
+.portal-contact .portal-heading-line{background:#80a7cf}
+.portal-contact p,.portal-contact .instagram-url{color:var(--muted)}
+.portal-contact .portal-button{background:var(--blue);border-color:var(--blue);color:white}
+.portal-contact .portal-button:hover{background:var(--blue-hover);border-color:var(--blue-hover)}
+.portal-contact a:focus-visible{outline-color:var(--blue)}
+.portal-journal .page-heading h1:after,.portal-tour-detail .page-heading h1:after{background:#80a7cf}
+.portal-journal .archive-card{background:white;border-color:var(--portal-border);box-shadow:0 3px 18px #203a5a06}
+.portal-journal .archive-card .card-more{border-top-color:#e1e9f2;color:var(--blue)}
+.portal-tour-detail .simple-tour-lead{background:white;border-color:var(--portal-border);box-shadow:0 3px 20px #203a5a05}
+.portal-tour-detail .tour-dm-cta .tour-primary-link{background:var(--blue);color:white}
+.portal-tour-detail .tour-dm-cta .tour-primary-link:hover{background:var(--blue-hover)}
+.footer{width:100%;max-width:none;margin-inline:0;padding-inline:64px;background:white;color:var(--muted);border-top-color:#e4ebf2}
+.footer-bottom{color:#627386;border-color:#e4ebf2}
+.footer .footer-contact-short,.footer .instagram-url{color:var(--muted)}
+.footer .credits summary{color:var(--muted)}
+.footer .credits p{background:white;color:var(--ink);border-color:var(--line)}
+.footer a:focus-visible,.footer summary:focus-visible{outline-color:var(--blue)}
+@media(min-width:1600px){.header{padding-inline:max(64px,calc((100vw - 1440px)/2))}.footer{padding-inline:max(64px,calc((100vw - 1280px)/2))}}
+@media(max-width:1100px){.header,.footer{padding-inline:40px}}
+@media(max-width:800px){.header,.footer{padding-inline:24px}.top-nav{scrollbar-color:#b1c7de transparent}}

@@ -1,0 +1,86 @@
+/* Preserve complete photographs on phones and small tablets. */
+@media(max-width:800px){
+  .home-photo .home-photo-stage>img,
+  .photo-moments>figure:nth-child(n)>img,
+  .home-doors .door-photo,
+  .page-photo>img,
+  .about-photo-pair>figure:nth-child(n)>img,
+  .archive-card .trip-photo,
+  .report-figure .report-photo,
+  .report-photo-gallery>figure:nth-child(n)>img,
+  .report-photo-gallery.single-photo img,
+  .current-tour-poster img{
+    display:block;width:100%;max-width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;
+  }
+  .home-photo .home-photo-stage{height:auto;aspect-ratio:auto}
+  .home-photo .photo-title{top:22px;left:26px;right:22px;font-size:clamp(22px,3.8vw,30px);line-height:1.75}
+  .photo-moments{display:flex;flex-direction:column;align-items:center;gap:40px;padding-bottom:32px}
+  .photo-moments>figure:nth-child(n){width:100%;max-width:520px;margin:0;padding:0}
+  .photo-moments>figure.portrait-frame{max-width:320px}
+  .photo-moments figcaption{min-height:0;margin-top:12px;font-size:10px;line-height:1.9}
+  .about-photo-pair{grid-template-columns:minmax(0,1fr);gap:40px}
+  .about-photo-pair>figure:nth-child(n){width:100%;max-width:520px;justify-self:center;padding-top:0}
+  .about-photo-pair>figure.portrait-frame{max-width:320px}
+  .report-photo-gallery{grid-template-columns:minmax(0,1fr);row-gap:38px}
+  .report-photo-gallery>figure:nth-child(n){width:100%;margin-top:0}
+  .report-photo-gallery>figure.portrait-frame{max-width:360px;justify-self:center}
+  .home-next .home-next-grid.visual-tour,.simple-tour-lead{min-width:0}
+  .visual-tour>div,.simple-tour-lead>div,.tour-update-section>div,.home-doors>a,.archive-card{min-width:0}
+  .tour-primary-link,.text-link{max-width:100%;min-width:0}
+  .tour-primary-link>span:first-child,.text-link>span:first-child{min-width:0;overflow-wrap:break-word}
+  .tour-primary-link>span:last-child,.text-link>span:last-child{flex-shrink:0}
+  .instagram-url{overflow-wrap:anywhere}
+  .tour-facts dd{min-width:0;overflow-wrap:break-word}
+  .home-photo figcaption{flex-wrap:wrap;gap:3px 18px;line-height:1.9}
+}
+@media(max-width:640px){
+  .home-next .home-next-grid.visual-tour,.simple-tour-lead{grid-template-columns:minmax(0,1fr);gap:38px;align-items:start}
+  .visual-tour .home-tour-copy{width:100%;max-width:460px}
+  .visual-tour .current-tour-poster,.simple-tour-lead .current-tour-poster{width:100%;max-width:340px;justify-self:center}
+  .home-tour-copy>h3{font-size:28px;line-height:1.8}
+  .home-tour-copy .compact-tour-date{font-size:15px;line-height:2}
+  .home-tour-copy>p:not(.compact-tour-date){font-size:12px;line-height:2}
+  .home-tour-copy .tour-illustrations{justify-content:space-between;gap:18px;flex-wrap:nowrap;margin:26px 0 28px;max-width:370px}
+  .home-tour-copy .tour-illustrations li{min-width:0;flex:1;font-size:11px;line-height:1.8}
+  .home-tour-copy .tour-illustrations img{width:88px;max-width:100%;height:auto;margin-bottom:11px}
+  .home-tour-copy>.tour-primary-link,.simple-tour-lead .tour-primary-link{width:100%;max-width:430px;font-size:12px;min-height:52px;padding:15px 19px;gap:23px}
+  .home-tour-copy>.tour-primary-link>span:last-child{font-size:22px}
+  .archive-grid{grid-template-columns:minmax(0,1fr);row-gap:62px;column-gap:0}
+  .home-doors{grid-template-columns:minmax(0,1fr);row-gap:66px;column-gap:0}
+  .home-doors>a,.home-doors>a+a{border-left:0;padding-left:0}
+}
+@media(max-width:540px){
+  .home-photo .photo-title{top:18px;left:20px;right:18px;font-size:clamp(20px,6vw,27px);line-height:1.75;letter-spacing:.025em}
+  .home-intro .home-lead{flex-direction:column;align-items:flex-start;gap:14px}
+  .home-intro .home-lead>p{font-size:12px;line-height:2.1}
+  .home-intro .home-lead>.text-link{font-size:11px;gap:25px;line-height:1.9}
+  .photo-moments{gap:34px;padding-bottom:28px}
+  .photo-moments>figure.portrait-frame,.about-photo-pair>figure.portrait-frame{max-width:280px}
+  .photo-moments figcaption,.about-photo-pair figcaption,.page-photo figcaption,.report-photo-gallery figcaption{font-size:9px;line-height:1.9}
+  .report-photo-gallery>figure.portrait-frame{max-width:280px}
+  .home-tour-copy>h3{font-size:27px;line-height:1.8}
+  .home-tour-copy .compact-tour-date{font-size:14px}
+  .home-tour-copy .tour-illustrations li{font-size:10px}
+  .home-tour-copy .tour-illustrations img{width:82px}
+  .simple-tour-lead .tour-illustrations img{height:auto}
+  .bottom-contact-links .tour-primary-link{font-size:12px;min-height:52px}
+  .instagram-url,.bottom-contact-links .instagram-url{font-size:10px}
+  .team-list strong{white-space:normal}
+}
+@media(max-width:360px){
+  .home-photo .photo-title{top:15px;left:17px;right:15px;font-size:20px;line-height:1.7;letter-spacing:0}
+  .home-tour-copy>h3{font-size:25px}
+  .home-tour-copy .tour-illustrations{gap:12px}
+  .home-tour-copy .tour-illustrations img{width:74px}
+  .home-tour-copy .tour-illustrations li{font-size:9px}
+  .photo-moments>figure.portrait-frame,.about-photo-pair>figure.portrait-frame,.report-photo-gallery>figure.portrait-frame{max-width:250px}
+}
+@media(max-width:800px){
+  .illustrated-steps article>img,.simple-join>img,.simple-tour-lead .tour-illustrations img{height:auto}
+  .tour-primary-link,.text-link{white-space:normal}
+}
+@media(max-width:360px){
+  .stats>div{min-width:0}
+  .stats strong{font-size:30px}
+  .stats>div:first-child strong span{font-size:18px}
+}

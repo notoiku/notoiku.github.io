@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://notoiku.github.io/sitemap.xml
